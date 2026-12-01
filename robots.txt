@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://aicos.com.tr/sitemap.xml
